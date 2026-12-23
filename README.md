@@ -87,3 +87,7 @@ Originally published by Ahmad et al. (2017) and re-analysed by Chicco & Jurman (
 ## Built with
 
 Python, pandas, scikit-learn, lifelines, matplotlib, and plain HTML/JavaScript for the app.
+
+## Licence
+
+Code and notebook: [MIT](LICENSE). The dataset in `data/` keeps its own licence (CC BY 4.0, UCI Machine Learning Repository).
